@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="en-US" demote-non-dropping-particle="never" page-range-format="expanded">
+  <info>
+    <title>Vancouver-PersianNumbers</title>
+    <id>http://www.zotero.org/styles/vancouver-persian-numbers</id>
+    <link href="http://www.zotero.org/styles/vancouver" rel="template"/>
+    <author>
+      <name>Custom Persian Numbers Version</name>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="generic-base"/>
+    <updated>2025-08-09T00:00:00+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+
+  <!-- Locale for Persian numbers in citations -->
+  <locale xml:lang="fa">
+    <terms>
+      <term name="open-bracket">[</term>
+      <term name="close-bracket">]</term>
+    </terms>
+  </locale>
+
+  <!-- Citation format -->
+  <citation collapse="citation-number">
+    <layout prefix="[" suffix="]" delimiter=",">
+      <text variable="citation-number" prefix="" suffix="">
+        <number form="numeric" prefix="" suffix="" />
+      </text>
+    </layout>
+  </citation>
+
+  <!-- Bibliography format -->
+  <bibliography et-al-min="7" et-al-use-first="6" second-field-align="flush">
+    <layout>
+      <text variable="citation-number" suffix=". "/>
+      <text variable="author" suffix=", "/>
+      <text variable="title" suffix=". "/>
+      <text variable="container-title" font-style="italic" suffix=", "/>
+      <date variable="issued" suffix=". ">
+        <date-part name="year"/>
+      </date>
+      <text variable="volume" suffix=". "/>
+      <text variable="page" prefix="p. "/>
+    </layout>
+  </bibliography>
+</style>
